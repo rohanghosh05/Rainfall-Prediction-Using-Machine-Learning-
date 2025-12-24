@@ -1,5 +1,21 @@
 # 🌧️ Rainfall Prediction using Machine Learning
 
+## 📑 Table of Contents
+
+* [📌 Project Overview](#-project-overview)
+* [🧠 Problem Statement](#-problem-statement)
+* [🛠️ Tech Stack](#️-tech-stack)
+* [📂 Repository Structure](#-repository-structure)
+* [📊 Dataset Handling](#-dataset-handling)
+* [🔍 Exploratory Data Analysis (EDA)](#-exploratory-data-analysis-eda)
+* [🧪 Model Building](#-model-building)
+* [📈 Model Evaluation](#-model-evaluation)
+* [💾 Model Serialization](#-model-serialization)
+* [🚀 How to Run the Project](#-how-to-run-the-project)
+* [📌 Key Highlights](#-key-highlights)
+* [🔮 Future Improvements](#-future-improvements)
+* [👨‍💻 Author](#-author)
+
 ## 📌 Project Overview
 
 This repository contains a **Rainfall Prediction system** built using **Python and Machine Learning**. The project is designed to predict rainfall based on historical weather features. It demonstrates an **end-to-end ML workflow** — from data preprocessing and model training to evaluation and model serialization.
